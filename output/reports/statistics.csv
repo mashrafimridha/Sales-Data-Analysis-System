@@ -1,0 +1,12 @@
+Statistic,Value
+Total Sales Records,550.0
+Total Revenue,4040261270.94
+Average Revenue,7345929.58
+Maximum Revenue,28734589.8
+Minimum Revenue,57887.04
+NumPy Mean Revenue,7345929.58
+NumPy Median Revenue,7420794.28
+NumPy Std Deviation,4523533.6
+NumPy Max Revenue,28734589.8
+NumPy Min Revenue,57887.04
+NumPy Revenue Range,28676702.76
